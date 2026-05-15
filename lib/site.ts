@@ -29,7 +29,7 @@ export const services: Service[] = [
     name: "Termite Control",
     short: "Pre & post-construction protection.",
     icon: "Bug",
-    image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80",
+    image: "/services/termite_control_1778877700361.png",
     description:
       "Pre-construction soil treatment and post-construction barrier sprays using IPCA-approved chemicals. Protects wooden frames, furniture, and structural integrity for years.",
     highlights: ["Pre-construction soil treatment", "Post-construction injection", "5–10 year warranty options", "Odourless, low-toxicity formula"]
@@ -39,7 +39,7 @@ export const services: Service[] = [
     name: "Cockroach Control",
     short: "German + American roach elimination.",
     icon: "Bug",
-    image: "https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=800&q=80",
+    image: "/services/cockroach_control_1778877714279.png",
     description:
       "Targeted gel-baiting and residual spraying that wipes out colonies at the source — kitchens, drains, and electrical points. Safe for kids and pets.",
     highlights: ["Gel baiting (no spray smell)", "Drain & cabinet treatment", "60-day service warranty", "Food-area safe"]
@@ -49,7 +49,7 @@ export const services: Service[] = [
     name: "Bed Bug Treatment",
     short: "End sleepless, itchy nights.",
     icon: "BedDouble",
-    image: "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=800&q=80",
+    image: "/services/bed_bug_treatment_1778877728783.png",
     description:
       "Mattress, frame, and crack-and-crevice treatment using contact + residual insecticides. Two follow-up visits to break the breeding cycle.",
     highlights: ["3-visit treatment cycle", "Mattress steam option", "Egg + adult kill", "Residency hostels covered"]
@@ -59,7 +59,7 @@ export const services: Service[] = [
     name: "Rodent / Rat Control",
     short: "Traps, bait stations, exclusion.",
     icon: "MousePointer2",
-    image: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
+    image: "/services/rodent_control_1778877742769.png",
     description:
       "Glue boards, snap traps, and tamper-proof bait stations placed strategically. Entry-point sealing so rats don't return.",
     highlights: ["Tamper-proof bait stations", "Entry-point sealing", "Monthly maintenance plans", "Warehouses + homes"]
@@ -69,7 +69,7 @@ export const services: Service[] = [
     name: "Mosquito Control",
     short: "Fight dengue, malaria, chikungunya.",
     icon: "Droplets",
-    image: "https://images.unsplash.com/photo-1583407723467-9b2d22504831?w=800&q=80",
+    image: "/services/mosquito_control_1778877756438.png",
     description:
       "Outdoor fogging + indoor residual spray + larvicide for stagnant water. The only way to break the disease vector cycle.",
     highlights: ["Outdoor thermal fogging", "Larval source reduction", "Society-wide contracts", "Monsoon-season packages"]
@@ -79,7 +79,7 @@ export const services: Service[] = [
     name: "Wood Borer Control",
     short: "Save wooden furniture & doors.",
     icon: "TreePine",
-    image: "https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?w=800&q=80",
+    image: "/services/wood_borer_control_1778877774462.png",
     description:
       "Injection treatment into bore-holes plus surface coating. Protects antique and modern woodwork from powder-post beetles.",
     highlights: ["Bore-hole injection", "Surface protective coat", "Furniture-safe chemicals", "1-year warranty"]
@@ -89,7 +89,7 @@ export const services: Service[] = [
     name: "Bird & Lizard Control",
     short: "Humane deterrents & netting.",
     icon: "Bird",
-    image: "https://images.unsplash.com/photo-1494526585095-c41746248156?w=800&q=80",
+    image: "/services/bird_control_1778877789864.png",
     description:
       "Bird netting, spikes, and lizard repellents — no harm to the animals, just keep them out of your space.",
     highlights: ["Pigeon netting", "Anti-bird spikes", "Lizard repellent gel", "Balcony + AC duct sealing"]
@@ -99,7 +99,7 @@ export const services: Service[] = [
     name: "Ant & Fly Control",
     short: "Kitchen-safe gel + spray.",
     icon: "Sparkles",
-    image: "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800&q=80",
+    image: "/services/ant_fly_control_1778877805660.png",
     description:
       "Red ant, sugar ant, and housefly control using gel baits and IGR sprays. Long residual effect without odour.",
     highlights: ["Gel baiting", "Insect Growth Regulator", "Kitchen-area safe", "90-day warranty"]
@@ -109,7 +109,7 @@ export const services: Service[] = [
     name: "Sanitization & Disinfection",
     short: "2-stage germ eradication.",
     icon: "ShieldCheck",
-    image: "https://images.unsplash.com/photo-1601758228041-f3b2795255f1?w=800&q=80",
+    image: "/services/sanitization_disinfection_1778877824087.png",
     description:
       "Surface + spatial disinfection using hospital-grade agents. 99% germ kill for offices, homes, schools, and clinics.",
     highlights: ["Surface + spatial fog", "Hospital-grade chemicals", "Police-verified crew", "Same-day service"]
