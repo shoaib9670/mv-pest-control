@@ -6,7 +6,7 @@ import StickyCall from "@/components/StickyCall";
 import WhatsAppButton from "@/components/WhatsAppButton";
 
 export const metadata: Metadata = {
-  title: "M V Pest Control — Trusted Pest Management in Delhi NCR | 20+ Years",
+  title: "MV Pest Control — Trusted Pest Management in Delhi NCR | 20+ Years",
   description:
     "Free inspection, eco-friendly methods, police-verified technicians. Termite, cockroach, bed bug, rodent, mosquito control across Greater Noida, Noida, Delhi NCR, Lucknow.",
   keywords: [
@@ -17,10 +17,10 @@ export const metadata: Metadata = {
     "Noida",
     "Greater Noida",
     "Delhi NCR",
-    "M V Pest Control"
+    "MV Pest Control"
   ],
   openGraph: {
-    title: "M V Pest Control — Don't Risk Your Family's Safety",
+    title: "MV Pest Control — Don't Risk Your Family's Safety",
     description: "Free inspection. Licensed, eco-friendly pest management since 2015.",
     type: "website"
   }

@@ -8,7 +8,7 @@ export default function TeamSection() {
         <div className="relative overflow-hidden rounded-3xl shadow-premium ring-1 ring-primary-100">
           <Image
             src="/images/team-group.jpeg"
-            alt="M V Pest Control technician team"
+            alt="MV Pest Control technician team"
             width={1280}
             height={960}
             className="h-auto w-full object-cover"
@@ -21,7 +21,7 @@ export default function TeamSection() {
           25+ trained technicians.<br />One uniform standard.
         </h2>
         <p className="mt-4 text-primary-600">
-          Every M V Pest Control technician is uniformed, ID-badged, police-verified, and trained
+          Every MV Pest Control technician is uniformed, ID-badged, police-verified, and trained
           on safe-chemistry handling. We invest in continuous learning so the team that walks into
           your home is the team you can trust around your kids and pets.
         </p>

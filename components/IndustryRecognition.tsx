@@ -5,7 +5,7 @@ const moments = [
   {
     src: "/images/ipca-pcaup-2026.jpeg",
     title: "PCAUP Annual Summit 2026",
-    caption: "M V Pest Control leadership at the Pest Control Association of UP summit, Lucknow."
+    caption: "MV Pest Control leadership at the Pest Control Association of UP summit, Lucknow."
   },
   {
     src: "/images/ipca-58-speaker.jpeg",

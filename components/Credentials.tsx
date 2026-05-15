@@ -8,7 +8,7 @@ export default function Credentials() {
         <div className="relative overflow-hidden rounded-3xl shadow-premium ring-1 ring-primary-100">
           <Image
             src="/images/award-certificate.jpeg"
-            alt="M V Pest Control award and certificate ceremony"
+            alt="MV Pest Control award and certificate ceremony"
             width={800}
             height={600}
             className="h-auto w-full object-cover"
@@ -25,7 +25,7 @@ export default function Credentials() {
           Licensed, awarded,<br />industry-recognised.
         </h2>
         <p className="mt-4 text-primary-600">
-          M V Pest Control holds active membership with IPCA (Indian Pest Control Association)
+          MV Pest Control holds active membership with IPCA (Indian Pest Control Association)
           and PCAUP. Our work has been formally recognised through awards, certifications, and
           invitations to speak at national conventions.
         </p>

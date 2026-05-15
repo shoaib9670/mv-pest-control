@@ -10,7 +10,7 @@ function Icon({ name, className }: { name: string; className?: string }) {
   return <Cmp className={className} />;
 }
 
-export const metadata = { title: "Services — M V Pest Control" };
+export const metadata = { title: "Services — MV Pest Control" };
 
 export default function ServicesPage() {
   return (
@@ -28,7 +28,7 @@ export default function ServicesPage() {
             <div className="relative overflow-hidden rounded-3xl shadow-premium ring-1 ring-primary-100">
               <Image
                 src="/images/services-team-onsite.jpeg"
-                alt="M V Pest Control technicians on site"
+                alt="MV Pest Control technicians on site"
                 width={1280}
                 height={960}
                 className="h-56 w-full object-cover sm:h-72"

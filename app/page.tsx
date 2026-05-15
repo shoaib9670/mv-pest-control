@@ -50,7 +50,7 @@ export default function HomePage() {
       <section className="section-secondary">
         <div className="container-page py-12 sm:py-20">
           <SectionHeading
-            eyebrow="Why M V Pest Control"
+            eyebrow="Why MV Pest Control"
             title="Two decades of trust, built one home at a time."
             description="We've been in this business since before pest control was an industry in NCR. Here's what makes us different."
           />

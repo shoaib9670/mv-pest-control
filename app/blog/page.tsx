@@ -3,7 +3,7 @@ import SectionHeading from "@/components/SectionHeading";
 import { blogPosts } from "@/lib/site";
 import { Calendar, Clock, ArrowRight } from "lucide-react";
 
-export const metadata = { title: "Blog — M V Pest Control" };
+export const metadata = { title: "Blog — MV Pest Control" };
 
 export default function BlogPage() {
   return (

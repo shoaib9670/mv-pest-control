@@ -10,15 +10,15 @@ export default function Footer() {
         <div className="md:col-span-2">
           <div className="flex items-center gap-2.5">
             <div className="relative h-11 w-11 overflow-hidden rounded-full ring-2 ring-primary-700 shadow-premium">
-              <Image src="/images/logo.jpeg" alt="M V Pest Control" fill sizes="44px" className="object-cover" />
+              <Image src="/images/logo.jpeg" alt="MV Pest Control" fill sizes="44px" className="object-cover" />
             </div>
-            <span className="font-display text-lg font-extrabold text-white">M V Pest Control</span>
+            <span className="font-display text-lg font-extrabold text-white">MV Pest Control</span>
           </div>
           <p className="mt-4 max-w-sm text-sm text-primary-300">
             Trusted pest management across Delhi NCR &amp; Lucknow since 2015. Licensed, eco-friendly,
             police-verified technicians — protecting families from dengue, malaria, termites, and more.
           </p>
-          <p className="mt-4 text-xs text-primary-400">© {new Date().getFullYear()} M V Pest Control. All rights reserved.</p>
+          <p className="mt-4 text-xs text-primary-400">© {new Date().getFullYear()} MV Pest Control. All rights reserved.</p>
         </div>
 
         <div>

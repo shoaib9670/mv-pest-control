@@ -21,10 +21,10 @@ export default function Navbar() {
       <div className="container-page flex h-16 items-center justify-between gap-2">
         <Link href="/" className="flex min-w-0 items-center gap-2.5">
           <div className="relative h-9 w-9 shrink-0 overflow-hidden rounded-full ring-2 ring-primary-100 shadow-premium sm:h-10 sm:w-10">
-            <Image src="/images/logo.jpeg" alt="M V Pest Control" fill sizes="40px" className="object-cover" priority />
+            <Image src="/images/logo.jpeg" alt="MV Pest Control" fill sizes="40px" className="object-cover" priority />
           </div>
           <div className="min-w-0 leading-tight">
-            <p className="truncate font-display text-sm font-extrabold text-primary-900 sm:text-base">M V Pest Control</p>
+            <p className="truncate font-display text-sm font-extrabold text-primary-900 sm:text-base">MV Pest Control</p>
             <p className="hidden text-[11px] uppercase tracking-wider text-primary-600 sm:block">Termite Specialist · Since 2015</p>
           </div>
         </Link>

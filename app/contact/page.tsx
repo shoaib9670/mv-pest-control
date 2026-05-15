@@ -3,7 +3,7 @@ import LeadForm from "@/components/LeadForm";
 import { site } from "@/lib/site";
 import { Phone, Mail, MapPin, MessageCircle, Clock } from "lucide-react";
 
-export const metadata = { title: "Contact — M V Pest Control" };
+export const metadata = { title: "Contact — MV Pest Control" };
 
 export default function ContactPage() {
   return (
@@ -82,7 +82,7 @@ export default function ContactPage() {
 
             <div className="mt-8 overflow-hidden rounded-3xl border border-primary-100 shadow-premium">
               <iframe
-                title="M V Pest Control Location"
+                title="MV Pest Control Location"
                 src="https://maps-api-ssl.google.com/maps?hl=en-US&ll=28.62726,77.415979&output=embed&q=MAIN+ROAD+Taj+Highway,+Gol+Chakkar,+near+TIGRI,+Noida,+Uttar+Pradesh+201301,+India+(MV+Pest+Control)&z=16"
                 className="h-72 w-full border-0"
                 loading="lazy"

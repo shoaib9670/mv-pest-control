@@ -1,5 +1,5 @@
 export const site = {
-  name: "M V Pest Control",
+  name: "MV Pest Control",
   tagline: "Don't Risk Your Family's Safety",
   phonePrimary: "8076333896",
   phoneSecondary: "7210508650",
