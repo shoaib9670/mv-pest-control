@@ -56,11 +56,11 @@ export default function LeadForm({ compact = false }: { compact?: boolean }) {
 
   if (status === "ok") {
     return (
-      <div className="rounded-2xl border border-brand-200 bg-brand-50 p-6 text-center">
-        <CheckCircle2 className="mx-auto h-10 w-10 text-brand-600" />
-        <p className="mt-3 font-semibold text-brand-900">Request received!</p>
-        <p className="mt-1 text-sm text-brand-700">Our team will call you within 30 minutes.</p>
-        <button onClick={() => setStatus("idle")} className="mt-4 text-sm font-medium text-brand-700 underline">
+      <div className="rounded-2xl border border-primary-200 bg-primary-50 p-6 text-center">
+        <CheckCircle2 className="mx-auto h-10 w-10 text-primary-600" />
+        <p className="mt-3 font-semibold text-primary-900">Request received!</p>
+        <p className="mt-1 text-sm text-primary-700">Our team will call you within 30 minutes.</p>
+        <button onClick={() => setStatus("idle")} className="mt-4 text-sm font-medium text-primary-700 underline">
           Submit another
         </button>
       </div>
@@ -70,40 +70,40 @@ export default function LeadForm({ compact = false }: { compact?: boolean }) {
   return (
     <form onSubmit={onSubmit} className={`grid gap-4 ${compact ? "" : "sm:grid-cols-2"}`}>
       <div className="grid gap-1.5">
-        <label className="text-xs font-medium text-slate-700">Your Name</label>
+        <label className="text-xs font-medium text-primary-700">Your Name</label>
         <input
           name="name" required value={form.name} onChange={onChange} placeholder="Rahul Sharma"
-          className="rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm outline-none transition focus:border-brand-500 focus:ring-2 focus:ring-brand-100"
+          className="rounded-xl border border-primary-200 bg-white px-4 py-3 text-sm outline-none transition focus:border-primary-500 focus:ring-2 focus:ring-primary-100"
         />
       </div>
       <div className="grid gap-1.5">
-        <label className="text-xs font-medium text-slate-700">Mobile (10-digit)</label>
+        <label className="text-xs font-medium text-primary-700">Mobile (10-digit)</label>
         <input
           name="phone" required pattern="\d{10}" inputMode="numeric" value={form.phone} onChange={onChange} placeholder="98765 43210"
-          className="rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm outline-none transition focus:border-brand-500 focus:ring-2 focus:ring-brand-100"
+          className="rounded-xl border border-primary-200 bg-white px-4 py-3 text-sm outline-none transition focus:border-primary-500 focus:ring-2 focus:ring-primary-100"
         />
       </div>
       <div className="grid gap-1.5">
-        <label className="text-xs font-medium text-slate-700">Pincode</label>
+        <label className="text-xs font-medium text-primary-700">Pincode</label>
         <input
           name="pincode" required pattern="\d{6}" inputMode="numeric" value={form.pincode} onChange={onChange} placeholder="201301"
-          className="rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm outline-none transition focus:border-brand-500 focus:ring-2 focus:ring-brand-100"
+          className="rounded-xl border border-primary-200 bg-white px-4 py-3 text-sm outline-none transition focus:border-primary-500 focus:ring-2 focus:ring-primary-100"
         />
       </div>
       <div className="grid gap-1.5">
-        <label className="text-xs font-medium text-slate-700">Service Needed</label>
+        <label className="text-xs font-medium text-primary-700">Service Needed</label>
         <select
           name="service" value={form.service} onChange={onChange}
-          className="rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm outline-none transition focus:border-brand-500 focus:ring-2 focus:ring-brand-100"
+          className="rounded-xl border border-primary-200 bg-white px-4 py-3 text-sm outline-none transition focus:border-primary-500 focus:ring-2 focus:ring-primary-100"
         >
           {SERVICES.map(s => <option key={s}>{s}</option>)}
         </select>
       </div>
       <div className={`grid gap-1.5 ${compact ? "" : "sm:col-span-2"}`}>
-        <label className="text-xs font-medium text-slate-700">Brief description (optional)</label>
+        <label className="text-xs font-medium text-primary-700">Brief description (optional)</label>
         <textarea
           name="message" value={form.message} onChange={onChange} rows={3} placeholder="e.g., termite in wooden almirah"
-          className="rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm outline-none transition focus:border-brand-500 focus:ring-2 focus:ring-brand-100"
+          className="rounded-xl border border-primary-200 bg-white px-4 py-3 text-sm outline-none transition focus:border-primary-500 focus:ring-2 focus:ring-primary-100"
         />
       </div>
       <div className={`flex flex-wrap items-center gap-3 ${compact ? "" : "sm:col-span-2"}`}>
@@ -113,7 +113,7 @@ export default function LeadForm({ compact = false }: { compact?: boolean }) {
             : (<><Send className="h-4 w-4" /> Get Free Inspection</>)}
         </button>
         {status === "error" && <p className="text-xs text-red-600">Couldn't send. Please call directly.</p>}
-        <p className="text-xs text-slate-500">No spam. We call within 30 mins.</p>
+        <p className="text-xs text-primary-500">No spam. We call within 30 mins.</p>
       </div>
     </form>
   );

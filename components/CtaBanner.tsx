@@ -4,13 +4,19 @@ import { site } from "@/lib/site";
 export default function CtaBanner() {
   return (
     <section className="container-page py-10 sm:py-14">
-      <div className="overflow-hidden rounded-3xl bg-gradient-to-br from-brand-600 to-brand-700 p-6 text-white shadow-glow sm:p-12">
+      <div className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-primary-700 via-primary-800 to-primary-900 p-6 text-white shadow-premium sm:p-12">
+        {/* Subtle decorative pattern */}
+        <div className="pointer-events-none absolute inset-0 opacity-10" aria-hidden>
+          <div className="absolute -right-20 -top-20 h-64 w-64 rounded-full bg-accent-400 blur-3xl" />
+          <div className="absolute -bottom-20 -left-20 h-64 w-64 rounded-full bg-primary-300 blur-3xl" />
+        </div>
+        <div className="relative">
         <div className="grid gap-6 md:grid-cols-2 md:items-center">
           <div>
             <h3 className="font-display text-2xl font-extrabold sm:text-3xl">
               Pests in your home? Don't wait.
             </h3>
-            <p className="mt-2 text-brand-50">
+            <p className="mt-2 text-primary-100">
               Get a free same-day inspection. Our team responds within 30 minutes across NCR.
             </p>
           </div>
@@ -26,6 +32,7 @@ export default function CtaBanner() {
               <MessageCircle className="h-4 w-4" /> WhatsApp Us
             </a>
           </div>
+        </div>
         </div>
       </div>
     </section>

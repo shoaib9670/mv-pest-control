@@ -16,7 +16,7 @@ export default function HomePage() {
       <Hero />
 
       {/* Trust strip */}
-      <section className="border-y border-slate-100 bg-slate-50">
+      <section className="border-y border-primary-200 bg-primary-50">
         <div className="container-page grid grid-cols-2 gap-6 py-8 sm:grid-cols-4">
           {[
             { k: "20+", v: "Years Experience" },
@@ -25,15 +25,16 @@ export default function HomePage() {
             { k: "4.8★", v: "Customer Rating" }
           ].map((s) => (
             <div key={s.v} className="text-center">
-              <p className="font-display text-2xl font-extrabold text-brand-700 sm:text-3xl">{s.k}</p>
-              <p className="text-xs text-slate-600 sm:text-sm">{s.v}</p>
+              <p className="font-display text-2xl font-extrabold text-primary-700 sm:text-3xl">{s.k}</p>
+              <p className="text-xs text-primary-600 sm:text-sm">{s.v}</p>
             </div>
           ))}
         </div>
       </section>
 
       {/* Services */}
-      <section className="container-page py-12 sm:py-20">
+      <section className="section-primary">
+        <div className="container-page py-12 sm:py-20">
         <SectionHeading
           eyebrow="Our Services"
           title="Complete pest management, one trusted team."
@@ -42,10 +43,11 @@ export default function HomePage() {
         <div className="mt-10">
           <ServicesGrid />
         </div>
+        </div>
       </section>
 
       {/* Why Us */}
-      <section className="bg-gradient-to-b from-white to-brand-50/40">
+      <section className="section-secondary">
         <div className="container-page py-12 sm:py-20">
           <SectionHeading
             eyebrow="Why M V Pest Control"
@@ -71,7 +73,7 @@ export default function HomePage() {
       </section>
 
       {/* Our Team */}
-      <section className="bg-gradient-to-b from-white to-brand-50/40">
+      <section className="section-secondary">
         <div className="container-page py-12 sm:py-20">
           <TeamSection />
         </div>
@@ -90,7 +92,7 @@ export default function HomePage() {
       </section>
 
       {/* Industry Recognition */}
-      <section className="bg-gradient-to-b from-white to-brand-50/40">
+      <section className="section-primary">
         <div className="container-page py-12 sm:py-20">
           <SectionHeading
             eyebrow="Industry Recognition"
@@ -104,7 +106,7 @@ export default function HomePage() {
       </section>
 
       {/* Service areas */}
-      <section className="bg-slate-50">
+      <section className="bg-primary-50">
         <div className="container-page py-12 sm:py-20">
           <SectionHeading
             eyebrow="Service Areas"
@@ -112,8 +114,8 @@ export default function HomePage() {
           />
           <div className="mt-8 flex flex-wrap gap-3">
             {site.cities.map((c) => (
-              <span key={c} className="inline-flex items-center gap-2 rounded-full bg-white px-4 py-2 text-sm font-medium text-slate-700 shadow-soft">
-                <MapPin className="h-4 w-4 text-brand-600" /> {c}
+              <span key={c} className="inline-flex items-center gap-2 rounded-full border border-primary-100 bg-white px-4 py-2 text-sm font-medium text-primary-700 shadow-soft transition-all hover:shadow-premium hover:border-primary-300">
+                <MapPin className="h-4 w-4 text-primary-600" /> {c}
               </span>
             ))}
           </div>

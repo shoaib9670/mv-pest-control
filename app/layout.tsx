@@ -30,13 +30,13 @@ export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
   maximumScale: 5,
-  themeColor: "#059669"
+  themeColor: "#1e3a5f"
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en">
-      <body className="overflow-x-hidden bg-white text-slate-900 antialiased">
+      <body className="overflow-x-hidden bg-white text-primary-900 antialiased">
         <Navbar />
         <main className="min-h-[80vh]">{children}</main>
         <Footer />
