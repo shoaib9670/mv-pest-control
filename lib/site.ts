@@ -140,7 +140,7 @@ export const blogPosts = [
     date: "April 28, 2026",
     readTime: "5 min read",
     category: "Prevention",
-    image: "https://images.unsplash.com/photo-1583407723467-9b2d22504831?w=800"
+    image: "/gallery/spray-on-site.jpeg"
   },
   {
     slug: "termite-signs-early",
@@ -149,7 +149,7 @@ export const blogPosts = [
     date: "April 15, 2026",
     readTime: "6 min read",
     category: "Termite",
-    image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800"
+    image: "/gallery/termite-drilling.jpeg"
   },
   {
     slug: "bed-bug-myths",
@@ -158,7 +158,7 @@ export const blogPosts = [
     date: "March 30, 2026",
     readTime: "4 min read",
     category: "Bed Bugs",
-    image: "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=800"
+    image: "/gallery/bed-bug-treatment.jpeg"
   },
   {
     slug: "kid-pet-safe-pest-control",
@@ -167,7 +167,7 @@ export const blogPosts = [
     date: "March 12, 2026",
     readTime: "7 min read",
     category: "Safety",
-    image: "https://images.unsplash.com/photo-1601758228041-f3b2795255f1?w=800"
+    image: "/gallery/team-ppe-mask.jpeg"
   },
   {
     slug: "cockroach-kitchen-tips",
@@ -176,7 +176,7 @@ export const blogPosts = [
     date: "February 22, 2026",
     readTime: "5 min read",
     category: "Cockroach",
-    image: "https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=800"
+    image: "/gallery/treatment-result.jpeg"
   },
   {
     slug: "society-pest-management",
@@ -185,6 +185,52 @@ export const blogPosts = [
     date: "February 5, 2026",
     readTime: "8 min read",
     category: "Commercial",
-    image: "https://images.unsplash.com/photo-1494526585095-c41746248156?w=800"
+    image: "/gallery/team-society-site.jpeg"
   }
+];
+
+export const featuredVideos = [
+  {
+    src: "/videos/field-work-1.mp4",
+    poster: "/gallery/spray-on-site.jpeg",
+    title: "On-site treatment in action",
+    caption: "Our certified technicians at work in a residential society."
+  },
+  {
+    src: "/videos/field-work-2.mp4",
+    poster: "/gallery/termite-drilling.jpeg",
+    title: "Termite barrier drilling",
+    caption: "Pre-construction injection treatment for long-term protection."
+  },
+  {
+    src: "/videos/field-work-3.mp4",
+    poster: "/gallery/bed-bug-treatment.jpeg",
+    title: "Bed-bug elimination",
+    caption: "Targeted crack-and-crevice treatment with safe chemicals."
+  },
+  {
+    src: "/videos/field-work-4.mp4",
+    poster: "/gallery/team-unity-mahagun.jpeg",
+    title: "Society-wide service",
+    caption: "Large-format treatment for Mahagun residential community."
+  },
+  {
+    src: "/videos/field-work-5.mp4",
+    poster: "/gallery/rooftop-treatment.jpeg",
+    title: "From the hills to the cities",
+    caption: "MV Pest Control reaches even the most remote service points."
+  }
+];
+
+export const gallery = [
+  { src: "/gallery/owner-world-map.jpeg", label: "Vision: pest-free homes, everywhere", category: "Brand" },
+  { src: "/gallery/team-unity-mahagun.jpeg", label: "Uniformed team at Mahagun society", category: "Team" },
+  { src: "/gallery/termite-drilling.jpeg", label: "Termite barrier injection", category: "Service" },
+  { src: "/gallery/team-ppe-mask.jpeg", label: "PPE-certified technicians", category: "Safety" },
+  { src: "/gallery/bed-bug-treatment.jpeg", label: "Bed-bug crack & crevice treatment", category: "Service" },
+  { src: "/gallery/spray-on-site.jpeg", label: "Commercial premises spray", category: "Service" },
+  { src: "/gallery/rooftop-treatment.jpeg", label: "Hill-station service call", category: "Coverage" },
+  { src: "/gallery/team-customer-home.jpeg", label: "Happy customer hand-over", category: "Customer" },
+  { src: "/gallery/team-society-site.jpeg", label: "Society disinfection drive", category: "Team" },
+  { src: "/gallery/ipca-conference.jpeg", label: "IPCA national conference", category: "Recognition" }
 ];

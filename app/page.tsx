@@ -1,6 +1,7 @@
 import Hero from "@/components/Hero";
 import SectionHeading from "@/components/SectionHeading";
 import ServicesGrid from "@/components/ServicesGrid";
+import FeaturedWork from "@/components/FeaturedWork";
 import WhyUs from "@/components/WhyUs";
 import Process from "@/components/Process";
 import CtaBanner from "@/components/CtaBanner";
@@ -14,7 +15,6 @@ export default function HomePage() {
   return (
     <>
       <Hero />
-
       {/* Trust strip */}
       <section className="border-y border-primary-200 bg-primary-50">
         <div className="container-page grid grid-cols-2 gap-6 py-8 sm:grid-cols-4">
@@ -43,6 +43,20 @@ export default function HomePage() {
         <div className="mt-10">
           <ServicesGrid />
         </div>
+        </div>
+      </section>
+
+      {/* Featured Work */}
+      <section className="bg-primary-50">
+        <div className="container-page py-12 sm:py-20">
+          <SectionHeading
+            eyebrow="Our Field Work"
+            title="Evidence of our professional service."
+            description="Real videos and photos capturing our professional technicians on active sites across homes, societies, and corporate complexes."
+          />
+          <div className="mt-10">
+            <FeaturedWork />
+          </div>
         </div>
       </section>
 
